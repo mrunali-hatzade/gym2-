@@ -1,0 +1,6 @@
+{
+  "name": "AERA Performance Club",
+  "description": "An immersive, world-class luxury gym website featuring cinematic visual design, athletic branding, interactive before/after transitions, customizable training program exploration, and premium client booking systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
